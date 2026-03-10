@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Website Marketing</title>
+<link rel="stylesheet" href="style.css">
+
+<script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.67/build/spline-viewer.js"></script>
+</head>
+
+<body>
+
+<header>
+<h1>Website Marketing</h1>
+
+<nav>
+<a onclick="showPage('home')">Home</a>
+<a onclick="showPage('developer')">Developer Dashboard</a>
+<a onclick="showPage('marketplace')">Marketplace</a>
+<a onclick="showPage('purchases')">Purchases</a>
+</nav>
+</header>
+
+
+<!-- HOME PAGE -->
+<section id="home" class="page active">
+
+<div class="split">
+
+<div class="left">
+
+<h2>Welcome to Website Marketing</h2>
+
+<p>
+A platform where developers can sell their websites and
+customers can request and purchase ready-made websites.
+</p>
+
+<button onclick="showOptions()">Next</button>
+
+<div id="options">
+
+<button onclick="showPage('developer')">Developer</button>
+
+<button onclick="showPage('customer')">Customer</button>
+
+</div>
+
+</div>
+
+
+<div class="right">
+
+<spline-viewer url="https://prod.spline.design/28QMfKwTqoHKZpB3/scene.splinecode"></spline-viewer>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- DEVELOPER DASHBOARD -->
+<section id="developer" class="page">
+
+<div class="split">
+
+<div class="left">
+
+<h2>Create Your Own Website</h2>
+
+<form id="uploadForm">
+
+<input type="text" placeholder="Website Image URL" id="image" required>
+
+<input type="text" placeholder="Website Name" id="name" required>
+
+<input type="text" placeholder="Developer Name" id="developerName" required>
+
+<input type="number" placeholder="Price" id="price" required>
+
+<input type="text" placeholder="Demo Link" id="demo" required>
+
+<button type="submit">Upload Website</button>
+
+</form>
+
+</div>
+
+<div class="right">
+
+<h3>Customer Requests</h3>
+
+<div id="requests"></div>
+
+<spline-viewer url="https://prod.spline.design/65f9PqcvQiRd322O/scene.splinecode"></spline-viewer>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CUSTOMER PAGE -->
+<section id="customer" class="page">
+
+<h2>Customer Request</h2>
+
+<form id="requestForm">
+
+<input type="text" placeholder="Customer Name" id="customerName" required>
+
+<textarea placeholder="Website Requirements" id="requirements"></textarea>
+
+<button type="submit">Submit Request</button>
+
+</form>
+
+</section>
+
+
+<!-- MARKETPLACE -->
+<section id="marketplace" class="page">
+
+<h2>Marketplace</h2>
+
+<div id="marketCards" class="cards"></div>
+
+</section>
+
+
+<!-- PURCHASES -->
+<section id="purchases" class="page">
+
+<h2>Purchased Websites</h2>
+
+<div id="purchaseList"></div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
